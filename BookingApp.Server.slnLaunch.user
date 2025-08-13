@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BookingApp.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\BookingApp.Client\\BookingApp.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
